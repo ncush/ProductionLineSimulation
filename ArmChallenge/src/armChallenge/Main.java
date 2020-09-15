@@ -6,17 +6,18 @@ import java.util.Random;
 public class Main {
 
 	public static void main(String[] args) {
-		conveyorBelt(5);
+		initialiseConveyorBelt(5);
 
 	}
 	
-	private static void conveyorBelt(int size) {
+	private static void initialiseConveyorBelt(int size) {
 		Random r = new Random(); 
 		char[] cb = new char[size]; 
 		for(int l = 0; l < size; l++) {
 			cb[l] = componentGenerator(r.nextInt(5));
 			System.out.println(Arrays.toString(cb));
 		}
+		runFactory(cb); 
 	}
 	
 	private static char componentGenerator(int ri) {
@@ -36,6 +37,13 @@ public class Main {
 		}
 			
 		}
+	
+	private static void runFactory(char[] cb) {
+		int count = 0;
+		while(count < 100) {
+			
+		}
 	}
+}
 	
 
