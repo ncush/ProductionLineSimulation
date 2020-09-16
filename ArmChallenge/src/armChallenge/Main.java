@@ -1,7 +1,9 @@
 package armChallenge;
 
 import java.util.Arrays;
+import java.util.LinkedList;
 import java.util.Random;
+import java.util.Stack;
 
 public class Main {
 
@@ -12,10 +14,10 @@ public class Main {
 	
 	private static void initialiseConveyorBelt(int size) {
 		Random r = new Random(); 
-		char[] cb = new char[size]; 
+		Stack<Character> cb = new Stack<Character>(); 
 		for(int l = 0; l < size; l++) {
-			cb[l] = componentGenerator(r.nextInt(5));
-			System.out.println(Arrays.toString(cb));
+			cb.add(componentGenerator(r.nextInt(5)));
+			System.out.println(cb.toString());
 		}
 		runFactory(cb); 
 	}
@@ -38,10 +40,13 @@ public class Main {
 			
 		}
 	
-	private static void runFactory(char[] cb) {
+	private static void runFactory(Stack cb) {
 		int count = 0;
 		while(count < 100) {
-			
+			cb.add(0, cb.peek());
+			cb.pop();
+			System.out.println(cb.toString());
+			count++;
 		}
 	}
 }
