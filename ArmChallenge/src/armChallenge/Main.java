@@ -43,10 +43,17 @@ public class Main {
 	private static void runFactory(Stack cb) {
 		int count = 0;
 		while(count < 100) {
+			cb = workersWorking(cb);
 			cb.add(0, cb.peek());
 			cb.pop();
 			System.out.println(cb.toString());
 			count++;
+		}
+	}
+	
+	private static Stack<Character> workersWorking(Stack cb) {
+		for(int l=0; l<cb.size(); l++) {
+			
 		}
 	}
 }
