@@ -8,6 +8,8 @@ import java.util.Stack;
 public class Main {
 
 	public static void main(String[] args) {
+		var f = new Factory();
+		f.start();
 		initialiseConveyorBelt(5);
 
 	}
