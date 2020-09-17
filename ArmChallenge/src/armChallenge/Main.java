@@ -8,9 +8,9 @@ import java.util.Stack;
 public class Main {
 
 	public static void main(String[] args) {
-		var f = new Factory();
+		var f = new ComponentFactory();
 		f.start();
-		initialiseConveyorBelt(5);
+		//initialiseConveyorBelt(5);
 
 	}
 	
@@ -52,12 +52,12 @@ public class Main {
 			count++;
 		}
 	}
-	
+	/*
 	private static Stack<Character> workersWorking(Stack cb) {
 		for(int l=0; l<cb.size(); l++) {
 			
 		}
-	}
+	} */
 }
 	
 
