@@ -5,7 +5,7 @@ public class ProductionLine {
 	Worker[][] workers; 
 	ConveyorBelt belt;
 	
-	public ProductionLine(int length) {
+	public ProductionLine(int length) { 
 		this.length = length; 
 		belt = new ConveyorBelt(length);
 		workers = generateWorkers(length, belt.numWorkers);
