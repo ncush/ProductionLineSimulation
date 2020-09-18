@@ -1,5 +1,5 @@
 package armChallenge;
 
-public interface Product {
+public interface Product extends Component{
 
 }

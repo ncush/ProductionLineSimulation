@@ -9,4 +9,7 @@ package armChallenge;
  */
 public interface Component {
 
+	String getName();
+	
+	int getId();
 }
