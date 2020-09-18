@@ -8,9 +8,8 @@ import java.util.Stack;
 public class Main {
 
 	public static void main(String[] args) {
-		var f = new ComponentFactory();
-		f.start();
-		//initialiseConveyorBelt(5);
+		var pl = new ProductionLine(3); 
+		
 
 	}
 	
@@ -21,7 +20,7 @@ public class Main {
 			cb.add(componentGenerator(r.nextInt(5)));
 			System.out.println(cb.toString());
 		}
-		runFactory(cb); 
+		//runFactory(cb); 
 	}
 	
 	private static char componentGenerator(int ri) {
@@ -41,7 +40,7 @@ public class Main {
 		}
 			
 		}
-	
+	/*
 	private static void runFactory(Stack cb) {
 		int count = 0;
 		while(count < 100) {
@@ -51,7 +50,7 @@ public class Main {
 			System.out.println(cb.toString());
 			count++;
 		}
-	}
+	}*/
 	/*
 	private static Stack<Character> workersWorking(Stack cb) {
 		for(int l=0; l<cb.size(); l++) {
