@@ -1,8 +1,8 @@
 package armChallenge;
 
 public class C implements Component {
-	String name; 
-	int id; 
+	private String name; 
+	private int id; 
 	
 	public C(int id){
 		name = "C";
@@ -14,6 +14,11 @@ public class C implements Component {
 
 	public int getId() {
 		return id;
+	}
+	
+	@Override
+	public String toString() {
+		return name;
 	}
 
 	

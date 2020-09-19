@@ -4,12 +4,12 @@ import java.util.Random;
 import java.util.Stack;
 
 public class ComponentFactory {
-	static int componentCount = 0; 
-	final Random r = new Random();
-	int percentA;
-	int percentB; 
-	int percentC;
-	int percentEmpty; 
+	private static int componentCount = 0; 
+	private final Random r = new Random();
+	private int percentA;
+	private int percentB; 
+	private int percentC;
+	private int percentEmpty; 
 	
 	//Generates Components
 	
@@ -26,8 +26,15 @@ public class ComponentFactory {
 		int sum = percentA; 
 		if(ri < sum) {
 			return new A(++componentCount); 
-		} else if(ri < sum += percentB) {
-			
+		} else if(ri < (sum += percentB)) {
+			return new B(++componentCount);
+		} else if(ri < (sum += percentC)) {
+			return new C(++componentCount); 
+		} else if (ri < (sum += percentEmpty)) {
+			return null;
+		} else {
+			System.out.println("ERROR: Over Limit Component Factory");
+			return null;
 		}
 	}
 	

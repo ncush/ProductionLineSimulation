@@ -9,8 +9,6 @@ public class Main {
 
 	public static void main(String[] args) {
 		var pl = new ProductionLine(3); 
-		
-
 	}
 	
 	private static void initialiseConveyorBelt(int size) {

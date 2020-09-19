@@ -2,10 +2,10 @@ package armChallenge;
 
 public class P implements Product {
 
-	String name; 
-	int id; 
-	A a; 
-	B b; 
+	private String name; 
+	private int id; 
+	private A a; 
+	private B b; 
 	
 	public P(int id){
 		name = "P";
@@ -17,6 +17,11 @@ public class P implements Product {
 
 	public int getId() {
 		return id;
+	}
+	
+	@Override
+	public String toString() {
+		return name;
 	}
 
 }
