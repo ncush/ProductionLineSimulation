@@ -1,10 +1,10 @@
 package armChallenge;
 
-import java.util.Stack;
+import java.util.ArrayList;
 
 public class ConveyorBelt {
 	private ComponentFactory cf; 
-	private Stack<Component> belt; 
+	private ArrayList<Component> belt; 
 	private final int numWorkers = 2;
 	private int length; 
 	//Holds components and moves them down a belt
@@ -12,8 +12,9 @@ public class ConveyorBelt {
 	public ConveyorBelt(int length ) {
 		cf = new ComponentFactory();
 		this.length = length; 
-		this.belt = new Stack<Component>();
+		this.belt = new ArrayList<Component>();
 		initialiseBelt();
+
 	}
 	
 	public ComponentFactory getCf() {
@@ -24,11 +25,11 @@ public class ConveyorBelt {
 		this.cf = cf;
 	}
 
-	public Stack<Component> getBelt() {
+	public ArrayList<Component> getBelt() {
 		return belt;
 	}
 
-	public void setBelt(Stack<Component> belt) {
+	public void setBelt(ArrayList<Component> belt) {
 		this.belt = belt;
 	}
 
@@ -44,14 +45,18 @@ public class ConveyorBelt {
 		return numWorkers;
 	}
 
-
-
 	private void initialiseBelt() {
 		for(int l = 0; l<length; l++) {
 			belt.add(cf.generateComponent()); 
 			System.out.println(belt);
 		}
 		
+	}
+	
+	public void move() {
+		belt.remove(length-1);
+		belt.add(0,cf.generateComponent());
+		System.out.println(belt);
 	}
 	
 	

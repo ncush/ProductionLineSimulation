@@ -22,4 +22,14 @@ public class ProductionLine {
 		}
 		return workers; 
 	}
+	
+	public void run(int steps) {
+		for (int l = 0; l<steps; l++) {
+			//Workers interact with Conveyor Belt
+			
+			//Move Belt one step
+			belt.move();
+		}
+		
+	}
 }
