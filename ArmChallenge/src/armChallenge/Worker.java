@@ -6,8 +6,37 @@ public class Worker {
 	private Component leftHand;
 	private Component rightHand; 
 	
-	
-	public void work(int id) {
+	public Worker(int id) {
 		
 	}
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public Component getLeftHand() {
+		return leftHand;
+	}
+
+	public void setLeftHand(Component leftHand) {
+		this.leftHand = leftHand;
+	}
+
+	public Component getRightHand() {
+		return rightHand;
+	}
+
+	public void setRightHand(Component rightHand) {
+		this.rightHand = rightHand;
+	}
+	
+	public void work(Component c) {
+		
+		
+	}
+	
 }

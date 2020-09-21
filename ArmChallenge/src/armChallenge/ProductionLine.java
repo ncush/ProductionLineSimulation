@@ -26,7 +26,9 @@ public class ProductionLine {
 	public void run(int steps) {
 		for (int l = 0; l<steps; l++) {
 			//Workers interact with Conveyor Belt
-			
+			for(int i = 0; i< workers.length; i++) {
+				workers[l][i].work(id);
+			}
 			//Move Belt one step
 			belt.move();
 		}
