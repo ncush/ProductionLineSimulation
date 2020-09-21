@@ -35,7 +35,14 @@ public class Worker {
 	}
 	
 	public void work(Component c) {
+		//8 possible scenarios
 		
+		
+		if(rightHand == null && leftHand == null) {
+			rightHand = c; 
+		} else {
+			if (rightHand)
+		}
 		
 	}
 	
