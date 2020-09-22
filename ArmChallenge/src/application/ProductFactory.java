@@ -1,5 +1,9 @@
 package application;
-
+/**
+ * 
+ * @author NiallCushnahan
+ * Generates a product based on which components are passed in. 
+ */
 import components.A;
 import components.B;
 import components.C;
@@ -9,7 +13,9 @@ import components.Product;
 import components.Q;
 
 public class ProductFactory {
-	
+
+	//Checks the class of two components passed in, and whether they can be used to create a product
+	//If not it throws an exception
 	public Product generateProduct(Component comp1, Component comp2) throws IllegalArgumentException{	
 		if(comp1 instanceof A && comp2 instanceof B) {
 			return new P((A)comp1, (B)comp2);

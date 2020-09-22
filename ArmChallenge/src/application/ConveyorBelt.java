@@ -3,6 +3,15 @@ package application;
 import java.util.ArrayList;
 
 import components.Component;
+/**
+ * 
+ * @author NiallCushnahan
+ * Used to hold components. 
+ * 
+ * numWorkers defines the number of workers that can interact with each component on the belt. 
+ * length defines the length of the belt. 
+ * 
+ */
 
 public class ConveyorBelt {
 	private ComponentCounter cc; 
@@ -56,7 +65,9 @@ public class ConveyorBelt {
 	public void setCc(ComponentCounter cc) {
 		this.cc = cc;
 	}
-
+	
+	//Generates a belt of defined length. 
+	//Components are generated using ComponentFactory cf
 	private void initialiseBelt() {
 		for(int l = 0; l<length; l++) {
 			belt.add(cf.generateComponent()); 
@@ -65,6 +76,9 @@ public class ConveyorBelt {
 		
 	}
 	
+	//Removes the last component in the belt.
+	//Counts the removed component. 
+	//Adds a new component to the beginning of the belt. 
 	public void move() {
 		cc.count(belt.remove(length-1));
 		belt.add(0,cf.generateComponent());

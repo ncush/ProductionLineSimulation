@@ -7,6 +7,12 @@ import components.Component;
 import components.P;
 import components.Q;
 
+/**
+ * 
+ * @author NiallCushnahan
+ * This class is for counting components. 
+ */
+
 public class ComponentCounter {
 	private int a;
 	private int b;
@@ -83,14 +89,20 @@ public class ComponentCounter {
 	public void setTotalProduct(int totalProduct) {
 		this.totalProduct = totalProduct;
 	}
-
+	
+	//Takes in a component
+	//Finds the specific Component
+	//adds to the counter for that Component
 	public void count(Component co) {
 		if (co instanceof A) {
 			++a;
+			++totalComponent;
 		} else if (co instanceof B) {
 			++b;
+			++totalComponent;
 		} else if (co instanceof C) {
 			++c;
+			++totalComponent;
 		} else if (co instanceof P) {
 			++p; 
 			++totalProduct; 

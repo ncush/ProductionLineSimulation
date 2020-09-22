@@ -1,5 +1,9 @@
 package components;
-
+/**
+ * 
+ * @author NiallCushnahan
+ *
+ */
 public class A implements Component{
 	
 	private String name; 

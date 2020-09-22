@@ -1,5 +1,9 @@
 package components;
-
+/**
+ * 
+ * @author NiallCushnahan
+ *
+ */
 public class P implements Product {
 	public static int numP = 0;  
 	private String name; 

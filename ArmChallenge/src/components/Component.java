@@ -4,9 +4,12 @@
 package components;
 
 /**
- * @author niall
+ * 
+ * @author NiallCushnahan
  *
  */
+
+
 public interface Component {
 
 	String getName();

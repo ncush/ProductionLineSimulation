@@ -7,7 +7,12 @@ import components.A;
 import components.B;
 import components.C;
 import components.Component;
-
+/**
+ * 
+ * @author NiallCushnahan
+ * This class is used to generate components.
+ * 
+ */
 public class ComponentFactory {
 	private static int componentCount = 0; 
 	private final Random r = new Random();
@@ -16,13 +21,20 @@ public class ComponentFactory {
 	private int percentC;
 	private int percentEmpty; 
 	
-	//Generates Components
+	public ComponentFactory() {
+		this(40, 20, 20, 20);
+	}
 	
-	public ComponentFactory() { 
-		percentA = 40; 
-		percentB = 20;
-		percentC = 20;
-		percentEmpty = 20;
+	public ComponentFactory(int percentA, int percentB, int percentC) {
+		this(percentA, percentB, percentC, (100 - (percentA + percentB + percentC)));
+	}
+	
+	//Percent ints define the frequency with which each component is generated. 
+	public ComponentFactory(int percentA, int percentB, int percentC, int percentEmpty) { 
+		this.percentA = percentA;
+		this.percentB = percentB;
+		this.percentC = percentC;
+		this.percentEmpty = percentEmpty;
 	}
 	
 	
@@ -58,7 +70,9 @@ public class ComponentFactory {
 	public void setPercentEmpty(int percentEmpty) {
 		this.percentEmpty = percentEmpty;
 	}
-
+	
+	//Generates a random number, and uses it to select a component. 
+	//The chosen component is returned. 
 	public Component generateComponent() {
 		int ri = r.nextInt(100); 
 		int sum = percentA; 
