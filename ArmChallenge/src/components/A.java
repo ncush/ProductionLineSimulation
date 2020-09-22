@@ -2,7 +2,7 @@ package components;
 /**
  * 
  * @author NiallCushnahan
- *
+ * Defines the A Component
  */
 public class A implements Component{
 	

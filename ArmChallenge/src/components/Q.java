@@ -2,7 +2,8 @@ package components;
 /**
  * 
  * @author NiallCushnahan
- *
+ * Defines the Q Product 
+ * Made up of an A component and a C component 
  */
 public class Q implements Product {
 	public static int numQ = 0; 

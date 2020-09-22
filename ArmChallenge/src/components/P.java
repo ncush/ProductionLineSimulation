@@ -2,7 +2,8 @@ package components;
 /**
  * 
  * @author NiallCushnahan
- *
+ * Define the P product
+ * Made up of an A component and a B component
  */
 public class P implements Product {
 	public static int numP = 0;  

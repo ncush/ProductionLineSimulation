@@ -2,7 +2,7 @@ package components;
 /**
  * 
  * @author NiallCushnahan
- *
+ * Defines the B component
  */
 public class B implements Component{
 	private String name; 

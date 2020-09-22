@@ -2,7 +2,7 @@ package components;
 /**
  * 
  * @author NiallCushnahan
- *
+ * Defines the C component
  */
 public class C implements Component {
 	private String name; 
