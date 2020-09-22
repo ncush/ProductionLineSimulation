@@ -2,9 +2,10 @@ package application;
 
 import java.util.ArrayList;
 
-import Components.Component;
+import components.Component;
 
 public class ConveyorBelt {
+	private ComponentCounter cc; 
 	private ComponentFactory cf; 
 	private ArrayList<Component> belt; 
 	private final int numWorkers = 2;
@@ -13,6 +14,7 @@ public class ConveyorBelt {
 	
 	public ConveyorBelt(int length ) {
 		cf = new ComponentFactory();
+		cc = new ComponentCounter();
 		this.length = length; 
 		this.belt = new ArrayList<Component>();
 		initialiseBelt();
@@ -47,6 +49,14 @@ public class ConveyorBelt {
 		return numWorkers;
 	}
 
+	public ComponentCounter getCc() {
+		return cc;
+	}
+
+	public void setCc(ComponentCounter cc) {
+		this.cc = cc;
+	}
+
 	private void initialiseBelt() {
 		for(int l = 0; l<length; l++) {
 			belt.add(cf.generateComponent()); 
@@ -56,7 +66,7 @@ public class ConveyorBelt {
 	}
 	
 	public void move() {
-		belt.remove(length-1);
+		cc.count(belt.remove(length-1));
 		belt.add(0,cf.generateComponent());
 		
 	}

@@ -3,10 +3,10 @@ package application;
 import java.util.Random;
 import java.util.Stack;
 
-import Components.A;
-import Components.B;
-import Components.C;
-import Components.Component;
+import components.A;
+import components.B;
+import components.C;
+import components.Component;
 
 public class ComponentFactory {
 	private static int componentCount = 0; 
@@ -26,6 +26,39 @@ public class ComponentFactory {
 	}
 	
 	
+	public int getPercentA() {
+		return percentA;
+	}
+
+
+	public void setPercentA(int percentA) {
+		this.percentA = percentA;
+	}
+
+	public int getPercentB() {
+		return percentB;
+	}
+
+	public void setPercentB(int percentB) {
+		this.percentB = percentB;
+	}
+
+	public int getPercentC() {
+		return percentC;
+	}
+
+	public void setPercentC(int percentC) {
+		this.percentC = percentC;
+	}
+
+	public int getPercentEmpty() {
+		return percentEmpty;
+	}
+
+	public void setPercentEmpty(int percentEmpty) {
+		this.percentEmpty = percentEmpty;
+	}
+
 	public Component generateComponent() {
 		int ri = r.nextInt(100); 
 		int sum = percentA; 
@@ -42,5 +75,7 @@ public class ComponentFactory {
 			return null;
 		}
 	}
+	
+	
 	
 }

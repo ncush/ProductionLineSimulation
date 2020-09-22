@@ -1,11 +1,11 @@
-package Components;
+package components;
 
-public class A implements Component{
+public class C implements Component {
 	private String name; 
 	private int id; 
 	
-	public A(int id){
-		name = "A";
+	public C(int id){
+		name = "C";
 	}
 
 	public String getName() {
@@ -21,4 +21,5 @@ public class A implements Component{
 		return name;
 	}
 
+	
 }

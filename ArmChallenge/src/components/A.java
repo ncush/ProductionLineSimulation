@@ -1,11 +1,12 @@
-package Components;
+package components;
 
-public class B implements Component{
+public class A implements Component{
+	
 	private String name; 
 	private int id; 
 	
-	public B(int id){
-		name = "B";
+	public A(int id){
+		name = "A";
 	}
 
 	public String getName() {

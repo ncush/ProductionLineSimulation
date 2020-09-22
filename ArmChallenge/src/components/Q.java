@@ -1,17 +1,17 @@
-package Components;
+package components;
 
-public class P implements Product {
-	public static int numP = 0;  
+public class Q implements Product {
+	public static int numQ = 0; 
 	private String name; 
 	private int id; 
 	private A a; 
-	private B b; 
+	private C c; 
 	
-	public P(A a, B b){
-		id = ++numP; 
-		name = "P";
+	public Q(A a, C c){
+		id = ++numQ; 
+		name = "Q";
 		this.a = a; 
-		this.b = b; 
+		this.c = c; 
 	}
 
 	public String getName() {
@@ -26,5 +26,4 @@ public class P implements Product {
 	public String toString() {
 		return name;
 	}
-
 }

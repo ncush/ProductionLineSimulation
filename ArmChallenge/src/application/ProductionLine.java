@@ -1,6 +1,6 @@
 package application;
 
-import Components.Component;
+import components.Component;
 
 public class ProductionLine {
 	private int length; 
@@ -26,15 +26,12 @@ public class ProductionLine {
 	
 	public void run(int steps) {
 		for (int l = 0; l<steps; l++) {
-			System.out.println("----Begin Step " + l + " ----");
-			System.out.println(belt.getBelt());
+			System.out.println("---- Begin Step " + l + " ----");
+			System.out.println("Before Worker Interaction: " + belt.getBelt());
 			//Workers interact with Conveyor Belt
 			for(int i = 0; i< length; i++) {
 				boolean change = false; 
 				for(int j = 0; j < workers.length; j++) {
-					System.out.println("---- Worker " + i + " " + j + " ----");
-					System.out.println("LH: "+ workers[j][i].getLeftHand() + " RH: " + workers[j][i].getRightHand() + " build: " + workers[j][i].getBuild() );
-					System.out.println(belt.getBelt());
 					if(change == false) {
 						Component temp; 
 						temp = workers[j][i].work(belt.getBelt().get(i));
@@ -45,15 +42,19 @@ public class ProductionLine {
 							workers[j][i].work();
 						}
 					}
-					System.out.println("LH: "+ workers[j][i].getLeftHand() + " RH: " + workers[j][i].getRightHand() + " build: " + workers[j][i].getBuild() );
-					System.out.println(belt.getBelt());
-					System.out.println("---- End Worker ----");
 				}
 				
 			}
 			//Move Belt one step
+			System.out.println("After Worker Interaction" + belt.getBelt());
+			System.out.println("---- End Step " + l + " ----");
 			belt.move();
 		}
-		
+	}
+	
+	
+	public void generateStatistics() {
+		System.out.printf("Number of Finished Products: \n"
+				+ "Total: " + belt.getCc().getTotalProduct() + "\n");
 	}
 }

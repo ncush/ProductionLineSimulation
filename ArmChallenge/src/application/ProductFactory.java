@@ -1,12 +1,12 @@
 package application;
 
-import Components.A;
-import Components.B;
-import Components.C;
-import Components.Component;
-import Components.P;
-import Components.Product;
-import Components.Q;
+import components.A;
+import components.B;
+import components.C;
+import components.Component;
+import components.P;
+import components.Product;
+import components.Q;
 
 public class ProductFactory {
 	

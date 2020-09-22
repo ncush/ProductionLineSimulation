@@ -1,7 +1,7 @@
 package application;
 
-import Components.Component;
-import Components.Product;
+import components.Component;
+import components.Product;
 
 public class Worker {
 	//Interacts with the belt and components to create new products
@@ -61,12 +61,12 @@ public class Worker {
 				if(rightHand instanceof Product) {
 					var p = rightHand; 
 					rightHand = leftHand; 
+					leftHand = null; 
 					return p; 
 				} else {
 					return null; 
 				}
-			} else {
-				
+			} else if (c instanceof Component && !(c instanceof Product))  {
 				if(rightHand == null) {
 					rightHand = c; 
 					return null; 
@@ -84,6 +84,8 @@ public class Worker {
 				} else {
 					return c; 
 				}
+			} else {
+				return c; 
 			}
 		}
 	}
@@ -94,7 +96,7 @@ public class Worker {
 	
 	private void build() {
 		if (build == 0){
-			build = 4; 
+			build = 3; 
 		} else {
 			if(build > 0) {
 				--build; 
