@@ -1,10 +1,8 @@
 package application;
 
 import Components.Component;
-import Components.Product;
 
 public class ProductionLine {
-	private Product[] productsMade; 
 	private int length; 
 	private Worker[][] workers; 
 	private ConveyorBelt belt;

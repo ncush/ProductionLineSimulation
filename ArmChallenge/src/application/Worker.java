@@ -1,6 +1,5 @@
 package application;
 
-import Components.A;
 import Components.Component;
 import Components.Product;
 
@@ -60,7 +59,9 @@ public class Worker {
 		} else {
 			if (c == null) {
 				if(rightHand instanceof Product) {
-					return rightHand; 
+					var p = rightHand; 
+					rightHand = leftHand; 
+					return p; 
 				} else {
 					return null; 
 				}
