@@ -1,4 +1,4 @@
-package armChallenge;
+package Components;
 
 public interface Product extends Component{
 	

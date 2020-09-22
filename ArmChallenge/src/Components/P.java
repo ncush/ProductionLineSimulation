@@ -1,15 +1,17 @@
-package armChallenge;
+package Components;
 
-public class Q implements Product {
+public class P implements Product {
+	public static int numP = 0;  
 	private String name; 
 	private int id; 
 	private A a; 
-	private C c; 
+	private B b; 
 	
-	public Q(int id, A a, C c){
-		name = "Q";
+	public P(A a, B b){
+		id = ++numP; 
+		name = "P";
 		this.a = a; 
-		this.c = c; 
+		this.b = b; 
 	}
 
 	public String getName() {
@@ -24,4 +26,5 @@ public class Q implements Product {
 	public String toString() {
 		return name;
 	}
+
 }

@@ -1,14 +1,11 @@
-package armChallenge;
+package Components;
 
-public class P implements Product {
-
+public class A implements Component{
 	private String name; 
 	private int id; 
-	private A a; 
-	private B b; 
 	
-	public P(int id){
-		name = "P";
+	public A(int id){
+		name = "A";
 	}
 
 	public String getName() {

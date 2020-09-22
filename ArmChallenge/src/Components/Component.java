@@ -1,7 +1,7 @@
 /**
  * 
  */
-package armChallenge;
+package Components;
 
 /**
  * @author niall

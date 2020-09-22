@@ -1,15 +1,29 @@
-package armChallenge;
+package application;
 
 import java.util.Arrays;
 import java.util.LinkedList;
 import java.util.Random;
 import java.util.Stack;
 
+import Components.A;
+import Components.B;
+import Components.Component;
+
 public class Main {
 
 	public static void main(String[] args) {
 		var pl = new ProductionLine(3); 
-		pl.run(10);
+		pl.run(100);
+		
+		Component leftHand = new A(10);
+		Component rightHand = new B(10);
+		Component[] hands = {leftHand, rightHand}; 
+		ProductFactory pf  = new ProductFactory();
+		
+		
+		pf.generateProduct(leftHand, rightHand);
+		
+		
 	}
 	
 	private static void initialiseConveyorBelt(int size) {

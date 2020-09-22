@@ -1,7 +1,12 @@
-package armChallenge;
+package application;
 
 import java.util.Random;
 import java.util.Stack;
+
+import Components.A;
+import Components.B;
+import Components.C;
+import Components.Component;
 
 public class ComponentFactory {
 	private static int componentCount = 0; 

@@ -1,4 +1,4 @@
-package armChallenge;
+package Components;
 
 public class B implements Component{
 	private String name; 

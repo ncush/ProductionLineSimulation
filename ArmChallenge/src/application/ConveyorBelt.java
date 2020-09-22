@@ -1,6 +1,8 @@
-package armChallenge;
+package application;
 
 import java.util.ArrayList;
+
+import Components.Component;
 
 public class ConveyorBelt {
 	private ComponentFactory cf; 
@@ -56,7 +58,7 @@ public class ConveyorBelt {
 	public void move() {
 		belt.remove(length-1);
 		belt.add(0,cf.generateComponent());
-		System.out.println(belt);
+		
 	}
 	
 	
